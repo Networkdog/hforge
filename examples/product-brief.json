@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "slug": "service-dashboard",
+  "name": "Service Dashboard",
+  "purpose": "Help operators find and resolve service incidents.",
+  "stack": "Choose after inspecting the target application and agreeing on constraints.",
+  "outcomes": [
+    "An operator can identify an unhealthy service and view its incident details."
+  ],
+  "businessRules": [
+    "Only authorized operators can change incident status."
+  ],
+  "constraints": [
+    "Do not expose sensitive incident data in logs or screenshots."
+  ],
+  "ui": {
+    "enabled": true,
+    "direction": "Calm, high-density operations interface with clear status hierarchy.",
+    "journeys": [
+      "Find a degraded service, open its incident, and inspect its status."
+    ]
+  },
+  "checks": []
+}
